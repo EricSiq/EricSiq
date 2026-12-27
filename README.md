@@ -1,6 +1,8 @@
 <h1 align="center">Eric Siqueira</h1>
 <h3 align="center">AI Systems Engineer: Building honest, production-grade agentic AI, local SLMs & explainable ML.</h3>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ericsiq&label=Profile%20views&color=0e75b6&style=flat" alt="ericsiq" /> </p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/eric-siqueira/">LinkedIn</a> ·
   <a href="mailto:eric.siqueira005@gmail.com">eric.siqueira005@gmail.com</a>
